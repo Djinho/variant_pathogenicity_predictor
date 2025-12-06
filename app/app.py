@@ -2,11 +2,15 @@ from flask import Flask, request, render_template_string, jsonify
 import pickle
 import numpy as np
 import requests
+import os
 
 app = Flask(__name__)
 
-# Load model
-with open('../model/model.pkl', 'rb') as f:
+# Load model - use path relative to this file
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODEL_PATH = os.path.join(BASE_DIR, 'model', 'model.pkl')
+
+with open(MODEL_PATH, 'rb') as f:
     model = pickle.load(f)
 
 # Valid chromosomes and alleles
@@ -23,7 +27,7 @@ EXAMPLE_VARIANTS = [
     {'chrom': '17', 'pos': '43094464', 'ref': 'C', 'alt': 'T', 'label': 'BRCA1 region'},
 ]
 
-HTML_TEMPLATE = '''
+HTML_TEMPLATE = r'''
 <!DOCTYPE html>
 <html>
 <head>
