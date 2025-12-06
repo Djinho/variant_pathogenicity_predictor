@@ -1,0 +1,101 @@
+GeneSymbol,Chromosome,PositionVCF,ReferenceAlleleVCF,AlternateAlleleVCF,ClinicalSignificance,ReviewStatus,label
+FOXRED1,11,126275389,C,T,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+FOXRED1,11,126277517,A,G,Likely pathogenic,"criteria provided, single submitter",1
+HFE,6,26093008,G,A,Benign,"criteria provided, single submitter",0
+HFE,6,26093215,G,T,Pathogenic,no assertion criteria provided,1
+HFE,6,26092916,A,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+WDR35,2,19989284,T,C,Pathogenic,no assertion criteria provided,1
+WDR35,2,19945787,T,C,Pathogenic,no assertion criteria provided,1
+WDR35,2,19933469,C,T,Likely pathogenic,"criteria provided, single submitter",1
+ABHD12,20,25302322,G,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+HOGA1,10,97611535,G,T,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+HOGA1,10,97598852,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+HOGA1,10,97600167,G,T,Pathogenic,no assertion criteria provided,1
+HOGA1,10,97584912,G,C,Pathogenic,"criteria provided, single submitter",1
+HOGA1,10,97601925,T,G,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+FAM161A,2,61840319,G,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+FAM161A,2,61839695,T,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+FAM161A,2,61839437,G,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+FAM161A,2,61836075,G,A,Pathogenic,"criteria provided, single submitter",1
+WDR62,19,36067415,G,C,Pathogenic,no assertion criteria provided,1
+WDR62,19,36083099,C,T,Pathogenic,no assertion criteria provided,1
+WDPCP,2,63492941,C,A,Pathogenic,no assertion criteria provided,1
+TBC1D24,16,2496587,G,C,Pathogenic,"criteria provided, single submitter",1
+TBC1D24,16,2496899,T,C,Pathogenic,no assertion criteria provided,1
+XPNPEP3,22,40924482,G,T,Pathogenic,"criteria provided, single submitter",1
+CEP152,15,48793359,T,G,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CEP152,15,48756289,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+SDCCAG8,1,243305133,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+SDCCAG8,1,243304716,A,T,Pathogenic,"criteria provided, single submitter",1
+OPN1SW,7,128775556,C,T,Likely benign,"criteria provided, single submitter",0
+UROD,1,45014803,G,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+UROD,1,45014803,G,A,Pathogenic,"criteria provided, single submitter",1
+UROD,1,45014071,G,C,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+UROD,1,45014835,C,G,Pathogenic,no assertion criteria provided,1
+UROD,1,45013187,C,T,Pathogenic,"criteria provided, single submitter",1
+UROD,1,45015006,G,A,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+UROD,1,45013928,T,G,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+UROD,1,45014017,C,T,Pathogenic,no assertion criteria provided,1
+UROD,1,45014976,C,A,Pathogenic,"criteria provided, single submitter",1
+LIPA,10,89225168,A,G,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+LIPA,10,89223710,C,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+LIPA,10,89222510,C,T,Pathogenic,"criteria provided, single submitter",1
+LIPA,10,89245776,G,C,Pathogenic,"criteria provided, single submitter",1
+HPSE2,10,98482733,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+HPSE2,10,98490103,G,A,Pathogenic,"criteria provided, single submitter",1
+HPSE2,10,99144391,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+ASAH1,8,18061724,G,T,Pathogenic,no assertion criteria provided,1
+ASAH1,8,18064501,T,A,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+ASAH1,8,18075559,T,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+ASAH1,8,18059424,T,C,Pathogenic,no assertion criteria provided,1
+ASAH1,8,18062383,G,C,Pathogenic,no assertion criteria provided,1
+TCN2,22,30615623,G,C,Benign,"criteria provided, multiple submitters, no conflicts",0
+TCN2,22,30613044,T,G,Pathogenic,no assertion criteria provided,1
+TCN2,22,30615125,A,T,Pathogenic,no assertion criteria provided,1
+PCARE,2,29073503,C,T,Pathogenic,no assertion criteria provided,1
+PCARE,2,29073706,G,A,Pathogenic,no assertion criteria provided,1
+TMEM127,2,96254117,T,G,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+TMEM127,2,96254050,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+TMEM127,2,96254998,C,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+VIPAS39,14,77444311,G,A,Pathogenic,no assertion criteria provided,1
+VIPAS39,14,77442636,G,A,Pathogenic,"criteria provided, single submitter",1
+VIPAS39,14,77435885,G,A,Pathogenic,no assertion criteria provided,1
+VIPAS39,14,77454101,A,C,Pathogenic,no assertion criteria provided,1
+CBS,21,43062988,C,T,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43066260,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43066353,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43063074,A,G,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43066264,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43059299,T,C,Likely pathogenic,"criteria provided, single submitter",1
+CBS,21,43053920,A,G,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43063931,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43058862,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43058970,T,G,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43060528,G,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+CBS,21,43065481,G,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+TPRN,9,137199473,C,T,Pathogenic/Likely pathogenic,no assertion criteria provided,1
+SLC52A3,20,765564,C,A,Pathogenic,no assertion criteria provided,1
+SLC52A3,20,763901,A,G,Pathogenic,no assertion criteria provided,1
+SLC52A3,20,765693,G,T,Pathogenic,no assertion criteria provided,1
+OAT,10,124412169,C,T,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124398076,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124412009,A,G,Pathogenic,no assertion criteria provided,1
+OAT,10,124408887,C,A,Pathogenic,no assertion criteria provided,1
+OAT,10,124405545,C,G,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124403019,C,G,Likely pathogenic,"criteria provided, single submitter",1
+OAT,10,124403015,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124398057,A,G,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124398012,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124397951,C,G,Benign,no assertion criteria provided,0
+OAT,10,124403835,T,C,Pathogenic,no assertion criteria provided,1
+OAT,10,124400865,G,A,Benign,"criteria provided, multiple submitters, no conflicts",0
+OAT,10,124401746,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124401785,G,A,Pathogenic,no assertion criteria provided,1
+OAT,10,124405534,C,T,Pathogenic,no assertion criteria provided,1
+OAT,10,124403847,G,A,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124403820,C,G,Pathogenic,no assertion criteria provided,1
+OAT,10,124400941,C,T,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124398090,C,T,Pathogenic/Likely pathogenic,no assertion criteria provided,1
+OAT,10,124398061,C,A,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124405457,A,T,Pathogenic,"criteria provided, multiple submitters, no conflicts",1
+OAT,10,124402930,G,C,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",1
